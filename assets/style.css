@@ -1,0 +1,105 @@
+
+/* Main dashboard */
+.stApp {
+    background-color: #080E1B;
+}
+
+/* Main content */
+.block-container {
+    padding-top: 2.5rem;
+    padding-bottom: 2rem;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #101827;
+    border-right: 1px solid #253247;
+}
+
+/* Financial metric cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg, #172238, #131D30
+    );
+    padding: 22px;
+    border: 1px solid #253247;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* Metric labels */
+[data-testid="stMetricLabel"] {
+    color: #94A3B8;
+    font-size: 14px;
+}
+
+/* Metric values */
+[data-testid="stMetricValue"] {
+    color: #F8FAFC;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Dashboard headings */
+h1 {
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+h2, h3 {
+    color: #E2E8F0;
+}
+
+/* Chart containers */
+[data-testid="stPlotlyChart"] {
+    background-color: #131D30;
+    border: 1px solid #253247;
+    border-radius: 16px;
+    padding: 10px;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button {
+    background-color: #4F46E5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background-color: #6366F1;
+    color: white;
+}
+
+/* Navigation tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 12px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: #131D30;
+    border-radius: 8px;
+    padding: 12px 20px;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #4338CA;
+    color: white;
+}
+
+/* Data table */
+[data-testid="stDataFrame"] {
+    border: 1px solid #253247;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* File uploader */
+[data-testid="stFileUploaderDropzone"] {
+    background-color: #172238;
+    border: 1px dashed #6366F1;
+    border-radius: 12px;
+}

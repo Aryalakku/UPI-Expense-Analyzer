@@ -1,0 +1,42 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Private bank statements and reports
+*.pdf
+*.xls
+*.xlsx
+*.csv
+
+# Allow fictional sample data
+!data/sample_transactions.csv
+
+# Private folders
+uploads/
+reports/
+private_data/
+
+# Testing cache
+.pytest_cache/
+.agents/

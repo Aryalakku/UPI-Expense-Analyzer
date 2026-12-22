@@ -1,0 +1,566 @@
+Date,Description,Amount,Type
+2026-01-01,Salary,45000,Credit
+2026-01-01,House Rent,10000,Debit
+2026-01-03,Rapido,107,Debit
+2026-01-03,Uber,457,Debit
+2026-01-06,Swiggy,130,Debit
+2026-01-06,Zomato,373,Debit
+2026-01-06,Rapido,179,Debit
+2026-01-08,BookMyShow,865,Debit
+2026-01-09,Rapido,164,Debit
+2026-01-09,Jio Recharge,341,Debit
+2026-01-09,Apollo Pharmacy,106,Debit
+2026-01-10,BookMyShow,632,Debit
+2026-01-11,Amazon,936,Debit
+2026-01-11,Rapido,295,Debit
+2026-01-12,DMart,398,Debit
+2026-01-12,Zomato,244,Debit
+2026-01-13,Local Cafe,276,Debit
+2026-01-13,Jio Recharge,334,Debit
+2026-01-15,Electricity Bill,627,Debit
+2026-01-15,DMart,361,Debit
+2026-01-15,Electricity Bill,800,Debit
+2026-01-16,Jio Recharge,297,Debit
+2026-01-16,BookMyShow,271,Debit
+2026-01-18,Apollo Pharmacy,396,Debit
+2026-01-20,Local Cafe,151,Debit
+2026-01-21,Amazon,2157,Debit
+2026-01-21,Netflix,576,Debit
+2026-01-21,Flipkart,866,Debit
+2026-01-22,Netflix,285,Debit
+2026-01-22,Flipkart,1058,Debit
+2026-01-24,Electricity Bill,1246,Debit
+2026-01-25,Uber,316,Debit
+2026-01-26,Amazon,2921,Debit
+2026-01-26,BookMyShow,770,Debit
+2026-01-26,Rapido,225,Debit
+2026-01-27,Local Cafe,493,Debit
+2026-01-27,Apollo Pharmacy,157,Debit
+2026-01-28,Local Cafe,116,Debit
+2026-01-29,DMart,748,Debit
+2026-01-29,Zomato,366,Debit
+2026-01-30,Rapido,217,Debit
+2026-01-30,Blinkit,910,Debit
+2026-01-31,BookMyShow,774,Debit
+2026-01-31,Uber,206,Debit
+2026-01-31,Uber,215,Debit
+2026-02-01,Salary,45000,Credit
+2026-02-01,House Rent,10000,Debit
+2026-02-01,BookMyShow,798,Debit
+2026-02-01,DMart,1395,Debit
+2026-02-02,Flipkart,1098,Debit
+2026-02-02,Uber,340,Debit
+2026-02-02,Blinkit,286,Debit
+2026-02-05,Netflix,230,Debit
+2026-02-06,Jio Recharge,231,Debit
+2026-02-06,DMart,981,Debit
+2026-02-06,Jio Recharge,438,Debit
+2026-02-07,Swiggy,796,Debit
+2026-02-07,Electricity Bill,1381,Debit
+2026-02-09,Apollo Pharmacy,756,Debit
+2026-02-09,Flipkart,656,Debit
+2026-02-10,DMart,523,Debit
+2026-02-10,Blinkit,106,Debit
+2026-02-11,Electricity Bill,1280,Debit
+2026-02-11,Uber,339,Debit
+2026-02-13,Local Cafe,427,Debit
+2026-02-13,Electricity Bill,1123,Debit
+2026-02-14,Uber,271,Debit
+2026-02-15,Electricity Bill,1476,Debit
+2026-02-17,Blinkit,139,Debit
+2026-02-17,Zomato,521,Debit
+2026-02-18,Rapido,64,Debit
+2026-02-18,Rapido,274,Debit
+2026-02-21,Apollo Pharmacy,228,Debit
+2026-02-21,Local Cafe,135,Debit
+2026-02-21,Apollo Pharmacy,645,Debit
+2026-02-22,Netflix,392,Debit
+2026-02-23,Amazon,2461,Debit
+2026-02-24,Rapido,287,Debit
+2026-02-24,Electricity Bill,1273,Debit
+2026-02-24,BookMyShow,906,Debit
+2026-02-25,BookMyShow,519,Debit
+2026-02-26,Netflix,481,Debit
+2026-02-26,Flipkart,1994,Debit
+2026-02-26,Electricity Bill,962,Debit
+2026-02-28,Rapido,66,Debit
+2026-03-01,Electricity Bill,735,Debit
+2026-03-01,Swiggy,702,Debit
+2026-03-01,Salary,45000,Credit
+2026-03-01,House Rent,10000,Debit
+2026-03-02,Swiggy,172,Debit
+2026-03-04,Zomato,182,Debit
+2026-03-05,Zomato,676,Debit
+2026-03-05,Rapido,121,Debit
+2026-03-06,Rapido,188,Debit
+2026-03-06,Uber,450,Debit
+2026-03-06,Jio Recharge,494,Debit
+2026-03-07,Rapido,250,Debit
+2026-03-07,Blinkit,933,Debit
+2026-03-07,Rapido,74,Debit
+2026-03-09,Local Cafe,473,Debit
+2026-03-09,DMart,1156,Debit
+2026-03-09,Flipkart,1934,Debit
+2026-03-13,Rapido,99,Debit
+2026-03-13,BookMyShow,547,Debit
+2026-03-13,Apollo Pharmacy,211,Debit
+2026-03-14,Electricity Bill,959,Debit
+2026-03-15,Unknown Merchant,18500,Debit
+2026-03-15,DMart,575,Debit
+2026-03-16,Blinkit,611,Debit
+2026-03-16,Local Cafe,572,Debit
+2026-03-18,Apollo Pharmacy,663,Debit
+2026-03-18,Zomato,201,Debit
+2026-03-18,Netflix,425,Debit
+2026-03-21,Uber,288,Debit
+2026-03-22,Swiggy,268,Debit
+2026-03-22,Blinkit,537,Debit
+2026-03-22,Local Cafe,305,Debit
+2026-03-23,Amazon,2163,Debit
+2026-03-23,Swiggy,499,Debit
+2026-03-23,Amazon,2032,Debit
+2026-03-24,Uber,177,Debit
+2026-03-24,Amazon,1191,Debit
+2026-03-24,Swiggy,693,Debit
+2026-03-26,Swiggy,151,Debit
+2026-03-26,Jio Recharge,443,Debit
+2026-03-27,Swiggy,620,Debit
+2026-03-29,Zomato,759,Debit
+2026-03-31,DMart,445,Debit
+2026-04-01,Salary,45000,Credit
+2026-04-01,House Rent,10000,Debit
+2026-04-01,Jio Recharge,503,Debit
+2026-04-04,Flipkart,1268,Debit
+2026-04-04,Jio Recharge,466,Debit
+2026-04-04,Netflix,447,Debit
+2026-04-05,Netflix,515,Debit
+2026-04-06,Rapido,117,Debit
+2026-04-06,DMart,468,Debit
+2026-04-07,Blinkit,747,Debit
+2026-04-07,Apollo Pharmacy,174,Debit
+2026-04-09,Jio Recharge,487,Debit
+2026-04-09,Zomato,225,Debit
+2026-04-09,Electricity Bill,718,Debit
+2026-04-10,Uber,258,Debit
+2026-04-10,Zomato,400,Debit
+2026-04-11,Blinkit,719,Debit
+2026-04-11,Amazon,946,Debit
+2026-04-13,Netflix,202,Debit
+2026-04-13,Uber,215,Debit
+2026-04-16,Amazon,1454,Debit
+2026-04-17,BookMyShow,551,Debit
+2026-04-18,Netflix,473,Debit
+2026-04-19,Electricity Bill,1000,Debit
+2026-04-19,Amazon,508,Debit
+2026-04-21,Local Cafe,241,Debit
+2026-04-21,Swiggy,103,Debit
+2026-04-21,Flipkart,735,Debit
+2026-04-22,Uber,459,Debit
+2026-04-22,Blinkit,975,Debit
+2026-04-26,Electricity Bill,536,Debit
+2026-04-27,Uber,300,Debit
+2026-04-27,Jio Recharge,481,Debit
+2026-04-28,Swiggy,415,Debit
+2026-04-29,Apollo Pharmacy,140,Debit
+2026-04-29,Flipkart,1060,Debit
+2026-04-30,Netflix,201,Debit
+2026-05-01,Salary,45000,Credit
+2026-05-01,House Rent,10000,Debit
+2026-05-01,Apollo Pharmacy,673,Debit
+2026-05-01,Local Cafe,308,Debit
+2026-05-02,Rapido,271,Debit
+2026-05-03,Apollo Pharmacy,281,Debit
+2026-05-04,Swiggy,283,Debit
+2026-05-04,BookMyShow,540,Debit
+2026-05-04,Apollo Pharmacy,521,Debit
+2026-05-05,Amazon,952,Debit
+2026-05-07,Local Cafe,340,Debit
+2026-05-07,Local Cafe,119,Debit
+2026-05-07,Rapido,101,Debit
+2026-05-08,Flipkart,1450,Debit
+2026-05-08,Local Cafe,507,Debit
+2026-05-08,Local Cafe,216,Debit
+2026-05-09,Swiggy,775,Debit
+2026-05-10,DMart,872,Debit
+2026-05-11,Local Cafe,135,Debit
+2026-05-11,Apollo Pharmacy,385,Debit
+2026-05-12,DMart,1591,Debit
+2026-05-12,Netflix,409,Debit
+2026-05-13,Amazon,1031,Debit
+2026-05-13,Swiggy,218,Debit
+2026-05-14,Swiggy,211,Debit
+2026-05-14,Jio Recharge,421,Debit
+2026-05-15,BookMyShow,521,Debit
+2026-05-15,DMart,1441,Debit
+2026-05-17,Jio Recharge,296,Debit
+2026-05-17,Amazon,481,Debit
+2026-05-17,BookMyShow,646,Debit
+2026-05-19,Flipkart,1966,Debit
+2026-05-20,Electronics Store,22000,Debit
+2026-05-21,Jio Recharge,359,Debit
+2026-05-21,Netflix,583,Debit
+2026-05-23,Electricity Bill,816,Debit
+2026-05-23,Netflix,358,Debit
+2026-05-24,DMart,1627,Debit
+2026-05-24,Amazon,2570,Debit
+2026-05-25,Rapido,157,Debit
+2026-05-26,Netflix,532,Debit
+2026-05-26,Jio Recharge,353,Debit
+2026-05-26,Uber,395,Debit
+2026-05-27,Electricity Bill,1353,Debit
+2026-05-27,Swiggy,411,Debit
+2026-05-27,Amazon,1160,Debit
+2026-05-28,Apollo Pharmacy,693,Debit
+2026-05-28,Jio Recharge,534,Debit
+2026-05-28,Flipkart,2104,Debit
+2026-05-29,Apollo Pharmacy,273,Debit
+2026-05-29,Electricity Bill,984,Debit
+2026-05-29,Blinkit,537,Debit
+2026-05-31,Electricity Bill,1179,Debit
+2026-05-31,Netflix,466,Debit
+2026-06-01,Apollo Pharmacy,340,Debit
+2026-06-01,House Rent,10000,Debit
+2026-06-01,Salary,45000,Credit
+2026-06-01,Zomato,988,Debit
+2026-06-02,Rapido,256,Debit
+2026-06-02,Rapido,87,Debit
+2026-06-05,Blinkit,249,Debit
+2026-06-06,DMart,1489,Debit
+2026-06-06,Jio Recharge,298,Debit
+2026-06-06,BookMyShow,913,Debit
+2026-06-07,Blinkit,918,Debit
+2026-06-07,Rapido,87,Debit
+2026-06-07,Netflix,501,Debit
+2026-06-10,Unknown Transfer,14500,Debit
+2026-06-10,Blinkit,202,Debit
+2026-06-10,Apollo Pharmacy,630,Debit
+2026-06-10,Rapido,95,Debit
+2026-06-11,Local Cafe,162,Debit
+2026-06-12,Electricity Bill,1109,Debit
+2026-06-12,Blinkit,1187,Debit
+2026-06-12,Uber,490,Debit
+2026-06-13,Apollo Pharmacy,553,Debit
+2026-06-13,Jio Recharge,616,Debit
+2026-06-14,Uber,460,Debit
+2026-06-14,Local Cafe,564,Debit
+2026-06-14,Electricity Bill,956,Debit
+2026-06-15,Blinkit,630,Debit
+2026-06-15,Apollo Pharmacy,353,Debit
+2026-06-15,Local Cafe,426,Debit
+2026-06-16,Apollo Pharmacy,633,Debit
+2026-06-16,Blinkit,589,Debit
+2026-06-17,BookMyShow,492,Debit
+2026-06-17,Blinkit,258,Debit
+2026-06-18,Amazon,1675,Debit
+2026-06-19,Uber,157,Debit
+2026-06-19,Electricity Bill,582,Debit
+2026-06-20,DMart,1621,Debit
+2026-06-21,BookMyShow,419,Debit
+2026-06-23,DMart,877,Debit
+2026-06-23,Electricity Bill,977,Debit
+2026-06-23,DMart,327,Debit
+2026-06-24,Local Cafe,315,Debit
+2026-06-25,Local Cafe,550,Debit
+2026-06-25,Apollo Pharmacy,698,Debit
+2026-06-25,BookMyShow,220,Debit
+2026-06-26,Blinkit,112,Debit
+2026-06-26,Flipkart,1423,Debit
+2026-06-26,Apollo Pharmacy,499,Debit
+2026-06-27,Apollo Pharmacy,717,Debit
+2026-06-27,Electricity Bill,1265,Debit
+2026-06-27,BookMyShow,759,Debit
+2026-06-28,Blinkit,549,Debit
+2026-06-29,DMart,1194,Debit
+2026-06-29,Swiggy,498,Debit
+2026-06-30,Netflix,496,Debit
+2026-06-30,Apollo Pharmacy,514,Debit
+2026-07-01,House Rent,10000,Debit
+2026-07-01,Salary,45000,Credit
+2026-07-01,Local Cafe,339,Debit
+2026-07-02,Jio Recharge,472,Debit
+2026-07-04,Jio Recharge,487,Debit
+2026-07-04,Netflix,162,Debit
+2026-07-04,Zomato,808,Debit
+2026-07-05,Uber,316,Debit
+2026-07-05,Uber,105,Debit
+2026-07-05,Amazon,1852,Debit
+2026-07-06,Rapido,166,Debit
+2026-07-06,Flipkart,1582,Debit
+2026-07-07,Blinkit,139,Debit
+2026-07-07,Amazon,2026,Debit
+2026-07-07,Amazon,635,Debit
+2026-07-09,Zomato,949,Debit
+2026-07-09,Rapido,216,Debit
+2026-07-12,Rapido,264,Debit
+2026-07-14,Rapido,82,Debit
+2026-07-15,Rapido,169,Debit
+2026-07-15,Jio Recharge,684,Debit
+2026-07-15,Netflix,207,Debit
+2026-07-16,Apollo Pharmacy,477,Debit
+2026-07-16,Uber,390,Debit
+2026-07-18,Amazon,742,Debit
+2026-07-20,DMart,1012,Debit
+2026-07-20,Jio Recharge,545,Debit
+2026-07-21,Zomato,756,Debit
+2026-07-22,Zomato,863,Debit
+2026-07-23,Local Cafe,450,Debit
+2026-07-23,Jio Recharge,611,Debit
+2026-07-26,Electricity Bill,938,Debit
+2026-07-26,Netflix,338,Debit
+2026-07-28,Local Cafe,350,Debit
+2026-07-28,Swiggy,530,Debit
+2026-07-30,DMart,560,Debit
+2026-07-30,Flipkart,2083,Debit
+2026-07-30,BookMyShow,356,Debit
+2026-07-31,Jio Recharge,612,Debit
+2026-07-31,Electricity Bill,1293,Debit
+2026-08-01,Salary,45000,Credit
+2026-08-01,House Rent,10000,Debit
+2026-08-01,Blinkit,992,Debit
+2026-08-01,Local Cafe,474,Debit
+2026-08-01,Jio Recharge,336,Debit
+2026-08-02,Local Cafe,225,Debit
+2026-08-02,Local Cafe,578,Debit
+2026-08-04,Blinkit,599,Debit
+2026-08-04,Apollo Pharmacy,575,Debit
+2026-08-05,Flipkart,317,Debit
+2026-08-05,Blinkit,765,Debit
+2026-08-05,Uber,329,Debit
+2026-08-06,Flipkart,1258,Debit
+2026-08-07,Amazon,2741,Debit
+2026-08-07,BookMyShow,482,Debit
+2026-08-09,Zomato,397,Debit
+2026-08-10,Blinkit,592,Debit
+2026-08-10,BookMyShow,687,Debit
+2026-08-10,Netflix,513,Debit
+2026-08-11,Rapido,153,Debit
+2026-08-11,Zomato,451,Debit
+2026-08-11,Blinkit,135,Debit
+2026-08-12,Amazon,2682,Debit
+2026-08-13,Flipkart,1942,Debit
+2026-08-13,Blinkit,1187,Debit
+2026-08-14,Flipkart,2058,Debit
+2026-08-14,Amazon,1555,Debit
+2026-08-15,Rapido,80,Debit
+2026-08-15,BookMyShow,397,Debit
+2026-08-16,Zomato,910,Debit
+2026-08-16,Electricity Bill,1473,Debit
+2026-08-17,Rapido,105,Debit
+2026-08-18,Apollo Pharmacy,637,Debit
+2026-08-18,Amazon,2714,Debit
+2026-08-18,Jio Recharge,343,Debit
+2026-08-20,Amazon,1231,Debit
+2026-08-21,Swiggy,646,Debit
+2026-08-21,Uber,234,Debit
+2026-08-22,Amazon,486,Debit
+2026-08-24,BookMyShow,329,Debit
+2026-08-24,Netflix,593,Debit
+2026-08-25,Blinkit,1080,Debit
+2026-08-25,Zomato,162,Debit
+2026-08-25,Jio Recharge,344,Debit
+2026-08-26,Flipkart,955,Debit
+2026-08-26,Swiggy,358,Debit
+2026-08-26,Local Cafe,344,Debit
+2026-08-29,Blinkit,251,Debit
+2026-08-29,Jio Recharge,521,Debit
+2026-08-29,Netflix,176,Debit
+2026-08-30,Uber,495,Debit
+2026-08-31,Zomato,404,Debit
+2026-08-31,Zomato,721,Debit
+2026-09-01,Jio Recharge,504,Debit
+2026-09-01,Apollo Pharmacy,733,Debit
+2026-09-01,Rapido,248,Debit
+2026-09-01,House Rent,10000,Debit
+2026-09-01,Salary,45000,Credit
+2026-09-02,Blinkit,1006,Debit
+2026-09-02,Amazon,2710,Debit
+2026-09-02,DMart,825,Debit
+2026-09-05,Netflix,257,Debit
+2026-09-06,Uber,202,Debit
+2026-09-06,Netflix,190,Debit
+2026-09-07,Electricity Bill,576,Debit
+2026-09-08,Swiggy,518,Debit
+2026-09-09,Blinkit,696,Debit
+2026-09-09,BookMyShow,808,Debit
+2026-09-09,Swiggy,337,Debit
+2026-09-10,BookMyShow,489,Debit
+2026-09-10,BookMyShow,664,Debit
+2026-09-12,Amazon,2860,Debit
+2026-09-13,DMart,435,Debit
+2026-09-14,Netflix,225,Debit
+2026-09-15,Local Cafe,172,Debit
+2026-09-15,Zomato,211,Debit
+2026-09-16,Apollo Pharmacy,414,Debit
+2026-09-17,Blinkit,354,Debit
+2026-09-17,Blinkit,722,Debit
+2026-09-18,Electricity Bill,1005,Debit
+2026-09-18,Blinkit,264,Debit
+2026-09-18,Amazon,2349,Debit
+2026-09-20,BookMyShow,530,Debit
+2026-09-20,Jio Recharge,327,Debit
+2026-09-20,Swiggy,193,Debit
+2026-09-21,Netflix,577,Debit
+2026-09-23,Jio Recharge,219,Debit
+2026-09-23,Apollo Pharmacy,279,Debit
+2026-09-24,Uber,379,Debit
+2026-09-24,Electricity Bill,1167,Debit
+2026-09-24,Blinkit,669,Debit
+2026-09-25,Blinkit,286,Debit
+2026-09-25,Netflix,565,Debit
+2026-09-25,Blinkit,812,Debit
+2026-09-26,Flipkart,1515,Debit
+2026-09-26,Netflix,202,Debit
+2026-09-26,Local Cafe,182,Debit
+2026-09-27,DMart,1620,Debit
+2026-09-27,Blinkit,690,Debit
+2026-09-28,Local Cafe,489,Debit
+2026-09-28,Electricity Bill,537,Debit
+2026-09-28,Blinkit,280,Debit
+2026-09-29,Amazon,1624,Debit
+2026-09-29,Zomato,941,Debit
+2026-09-30,Netflix,594,Debit
+2026-09-30,Local Cafe,100,Debit
+2026-09-30,Local Cafe,363,Debit
+2026-10-01,Salary,45000,Credit
+2026-10-01,House Rent,10000,Debit
+2026-10-01,DMart,311,Debit
+2026-10-01,Rapido,182,Debit
+2026-10-01,Flipkart,2241,Debit
+2026-10-02,Rapido,118,Debit
+2026-10-02,Electricity Bill,634,Debit
+2026-10-02,Apollo Pharmacy,152,Debit
+2026-10-03,Zomato,179,Debit
+2026-10-03,Blinkit,1092,Debit
+2026-10-04,BookMyShow,362,Debit
+2026-10-05,Electricity Bill,917,Debit
+2026-10-05,Electricity Bill,514,Debit
+2026-10-07,Local Cafe,567,Debit
+2026-10-09,Local Cafe,178,Debit
+2026-10-09,Zomato,813,Debit
+2026-10-09,Blinkit,697,Debit
+2026-10-10,DMart,1909,Debit
+2026-10-10,Blinkit,1067,Debit
+2026-10-11,Blinkit,396,Debit
+2026-10-12,Rapido,285,Debit
+2026-10-12,Jio Recharge,459,Debit
+2026-10-12,BookMyShow,339,Debit
+2026-10-14,Apollo Pharmacy,524,Debit
+2026-10-14,Flipkart,2279,Debit
+2026-10-15,Local Cafe,101,Debit
+2026-10-15,Amazon,1522,Debit
+2026-10-16,Flipkart,1561,Debit
+2026-10-16,Blinkit,1091,Debit
+2026-10-16,Local Cafe,176,Debit
+2026-10-17,Blinkit,759,Debit
+2026-10-17,Local Cafe,196,Debit
+2026-10-17,BookMyShow,444,Debit
+2026-10-18,Rapido,269,Debit
+2026-10-18,Apollo Pharmacy,520,Debit
+2026-10-18,Swiggy,425,Debit
+2026-10-19,DMart,1559,Debit
+2026-10-19,BookMyShow,590,Debit
+2026-10-19,Apollo Pharmacy,767,Debit
+2026-10-20,Blinkit,175,Debit
+2026-10-21,Electricity Bill,1488,Debit
+2026-10-22,Local Cafe,532,Debit
+2026-10-22,Local Cafe,151,Debit
+2026-10-23,Blinkit,131,Debit
+2026-10-23,BookMyShow,347,Debit
+2026-10-23,Zomato,688,Debit
+2026-10-24,Local Cafe,435,Debit
+2026-10-24,Uber,118,Debit
+2026-10-24,Blinkit,642,Debit
+2026-10-25,Jio Recharge,553,Debit
+2026-10-25,DMart,1530,Debit
+2026-10-27,Local Cafe,445,Debit
+2026-10-27,Local Cafe,373,Debit
+2026-10-28,Swiggy,732,Debit
+2026-10-28,Local Cafe,377,Debit
+2026-10-28,Flipkart,2198,Debit
+2026-10-30,Netflix,499,Debit
+2026-10-31,Rapido,241,Debit
+2026-10-31,Zomato,594,Debit
+2026-11-01,Salary,45000,Credit
+2026-11-01,House Rent,10000,Debit
+2026-11-03,Uber,435,Debit
+2026-11-03,Amazon,418,Debit
+2026-11-03,Swiggy,432,Debit
+2026-11-05,Flipkart,1735,Debit
+2026-11-05,DMart,498,Debit
+2026-11-06,Electricity Bill,921,Debit
+2026-11-07,Uber,169,Debit
+2026-11-09,Jio Recharge,548,Debit
+2026-11-09,Rapido,177,Debit
+2026-11-09,Jio Recharge,272,Debit
+2026-11-10,Blinkit,620,Debit
+2026-11-11,Amazon,338,Debit
+2026-11-11,Apollo Pharmacy,576,Debit
+2026-11-11,Amazon,2538,Debit
+2026-11-12,Zomato,602,Debit
+2026-11-13,Netflix,641,Debit
+2026-11-13,Jio Recharge,352,Debit
+2026-11-14,Rapido,148,Debit
+2026-11-14,BookMyShow,456,Debit
+2026-11-14,Blinkit,718,Debit
+2026-11-15,DMart,1371,Debit
+2026-11-15,Zomato,392,Debit
+2026-11-15,Flipkart,1411,Debit
+2026-11-16,Swiggy,774,Debit
+2026-11-16,DMart,762,Debit
+2026-11-19,Local Cafe,562,Debit
+2026-11-19,Amazon,1242,Debit
+2026-11-19,Jio Recharge,609,Debit
+2026-11-20,Rapido,212,Debit
+2026-11-20,Rapido,208,Debit
+2026-11-21,Netflix,535,Debit
+2026-11-21,BookMyShow,985,Debit
+2026-11-22,Netflix,198,Debit
+2026-11-24,Apollo Pharmacy,551,Debit
+2026-11-24,Swiggy,693,Debit
+2026-11-25,Zomato,452,Debit
+2026-11-25,BookMyShow,334,Debit
+2026-11-26,BookMyShow,625,Debit
+2026-11-26,Uber,182,Debit
+2026-11-27,Apollo Pharmacy,652,Debit
+2026-11-28,Electricity Bill,1013,Debit
+2026-11-28,Amazon,973,Debit
+2026-11-29,Local Cafe,583,Debit
+2026-11-29,Blinkit,704,Debit
+2026-11-30,Blinkit,254,Debit
+2026-11-30,Apollo Pharmacy,217,Debit
+2026-12-01,Apollo Pharmacy,331,Debit
+2026-12-01,House Rent,10000,Debit
+2026-12-01,Salary,45000,Credit
+2026-12-02,Zomato,959,Debit
+2026-12-02,Electricity Bill,874,Debit
+2026-12-02,Local Cafe,511,Debit
+2026-12-03,Electricity Bill,626,Debit
+2026-12-03,Blinkit,854,Debit
+2026-12-03,Swiggy,370,Debit
+2026-12-04,Jio Recharge,394,Debit
+2026-12-04,Local Cafe,426,Debit
+2026-12-05,Zomato,841,Debit
+2026-12-05,Rapido,170,Debit
+2026-12-07,Jio Recharge,312,Debit
+2026-12-07,Netflix,181,Debit
+2026-12-08,BookMyShow,509,Debit
+2026-12-08,Netflix,358,Debit
+2026-12-08,Zomato,293,Debit
+2026-12-11,Blinkit,337,Debit
+2026-12-11,Zomato,390,Debit
+2026-12-12,DMart,1129,Debit
+2026-12-13,Netflix,635,Debit
+2026-12-13,BookMyShow,913,Debit
+2026-12-14,BookMyShow,358,Debit
+2026-12-14,DMart,1541,Debit
+2026-12-14,Jio Recharge,579,Debit
+2026-12-16,Jio Recharge,407,Debit
+2026-12-16,Amazon,434,Debit
+2026-12-16,BookMyShow,579,Debit
+2026-12-17,Blinkit,1010,Debit
+2026-12-18,Local Cafe,285,Debit
+2026-12-20,Electricity Bill,1423,Debit
+2026-12-20,Netflix,332,Debit
+2026-12-22,Amazon,1077,Debit
+2026-12-22,Zomato,993,Debit
+2026-12-22,Blinkit,287,Debit
